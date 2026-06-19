@@ -1,0 +1,6 @@
+numpy
+soundfile
+librosa>=0.10
+scipy
+h5py
+tqdm

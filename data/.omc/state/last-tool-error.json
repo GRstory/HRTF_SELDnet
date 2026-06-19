@@ -1,0 +1,7 @@
+{
+  "tool_name": "PowerShell",
+  "tool_input_preview": "{\"command\":\"Get-ChildItem \\\"C:\\\\Users\\\\EmberCove.DESKTOP-JMH4MOP\\\\Desktop\\\\SELD\\\\data\\\\NIGENS\\\\NIGENS\\\\\\\" -ErrorAction SilentlyContinue | Select-Object -First 20 Name\",\"description\":\"Check if NIGENS e...",
+  "error": "Exit code 1",
+  "timestamp": "2026-06-15T07:10:42.148Z",
+  "retry_count": 1
+}

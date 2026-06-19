@@ -1,0 +1,17 @@
+{
+  version: 2,
+  mediaFileName: 'Explosion_redzone_1.wav',
+  cutSegments: [
+    {
+      start: 0,
+      end: 5.456932,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 5.456932,
+      name: '',
+      selected: true,
+    },
+  ],
+}
